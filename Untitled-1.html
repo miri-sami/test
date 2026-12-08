@@ -1,0 +1,59 @@
+<html>
+    <head>
+        <title>sami</title>
+        <style>
+            body {
+                background:linear-gradient(pink,white);
+                padding: 20px;
+                margin: 0;
+                font-family: Arial, sans-serif;
+                background-size: auto;
+                background-repeat: no-repeat;
+                height: 100vh;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            .login-container{
+                background: linear-gradient(rgb(255, 90, 90),white);
+                padding: 20px;
+                border-radius: 10px;    
+                width: 300px;
+                text-align: center;
+            }
+            .login-container h2 {
+                margin-bottom: 20px;
+            }
+            .login-container input {
+                width: 100%;
+                padding: 10px;
+                margin-bottom: 10px;
+                border: 1px solid #ccc;
+                border-radius: 5px;
+            }
+            .login-container button {
+                width: 100%;
+                padding: 10px;
+                background-color: #4CAF50;
+                color: white;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+            .login-container button:hover {
+                background: linear-gradient(rgb(141, 141, 243),white)
+            }
+
+        </style>
+    </head>
+    <body>
+        <div class="login-container">
+            <h2>Login</h2>
+            <form>
+                <input type="text" placeholder="Username" />
+                <input type="password" placeholder="Password" />
+                <button type="submit">Login</button>
+            </form>
+        </div>
+    </body>
+</html>
